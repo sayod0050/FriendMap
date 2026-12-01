@@ -20,6 +20,8 @@ const PHASE_1_FILES = [
   'friendmap-android/app/src/main/java/com/ss/friendmap/ui/screens/profile/ProfileScreen.kt',
   'friendmap-android/app/src/main/java/com/ss/friendmap/localization/AppStrings.kt',
   'friendmap-android/app/src/test/java/com/ss/friendmap/Phase1FoundationTest.kt',
+  'friendmap-android/.github/workflows/android-auto-release.yml',
+  'friendmap-android/scripts/auto-release.sh',
 ];
 
 export default function App() {

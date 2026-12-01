@@ -37,7 +37,18 @@ Because the AI Studio build container is a Node.js web runtime (no JDK, Gradle, 
    ./gradlew testDebugUnitTest
    ```
 
-## Signed Release APK (Reference for Phase 10)
+## Automated Release (GitHub Actions & Local Script)
+1. **GitHub Actions (`.github/workflows/android-auto-release.yml`):**
+   - Automatically runs unit tests and builds `app-debug.apk` and `app-release.apk` on pushes to `main` or manual dispatch.
+   - Pushing a version tag (e.g. `git tag v1.0.0-phase1 && git push origin v1.0.0-phase1`) automatically publishes a GitHub Release with both APKs attached.
+   - Optional repository secrets for signed releases: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
+2. **Local one-command script (`scripts/auto-release.sh`):**
+   ```bash
+   ./scripts/auto-release.sh
+   ```
+   Runs `testDebugUnitTest`, `assembleDebug`, and `assembleRelease`, copying APKs to `releases/`.
+
+## Signed Release APK (Manual Android Studio Option)
 1. In Android Studio: **Build > Generate Signed App Bundle / APK > APK**.
 2. Create or select a release `.jks` keystore stored outside source control.
 3. Select the `release` build variant and sign with V1/V2+ signatures.
