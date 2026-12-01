@@ -1,0 +1,6 @@
+{
+  "name": "FriendMap (Native Android — S&S)",
+  "description": "Phase 1 Native Android Kotlin + Jetpack Compose project for FriendMap by S&S (SAYOD AND SUBHON).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

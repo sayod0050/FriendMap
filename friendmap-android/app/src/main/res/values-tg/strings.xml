@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FriendMap</string>
+    <string name="developer_brand">S&amp;S</string>
+    <string name="developer_credit">Таҳияи S&amp;S — SAYOD AND SUBHON.</string>
+    <string name="tagline">Дӯстони шумо. Харитаи шумо. Интихоби шумо.</string>
+    <string name="nav_map">Харита</string>
+    <string name="nav_friends">Дӯстон</string>
+    <string name="nav_groups">Гурӯҳҳо</string>
+    <string name="nav_meetups">Вохӯриҳо</string>
+    <string name="nav_profile">Профил</string>
+    <string name="demo_banner_title">НАМОИШИ ДЕМО (Марҳилаи 1)</string>
+    <string name="demo_banner_subtitle">Танҳо маълумоти намунавӣ. Иҷозати GPS ва Firebase ҳоло фаъол нестанд.</string>
+</resources>

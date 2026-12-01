@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer subtle glow ring -->
+    <path
+        android:fillColor="#1A60A5FA"
+        android:pathData="M54,18c18.8,0 34,15.2 34,34c0,18.8 -15.2,34 -34,34c-18.8,0 -34,-15.2 -34,-34c0,-18.8 15.2,-34 34,-34z" />
+
+    <!-- Location Pin Body -->
+    <path
+        android:pathData="M54,23c-13.25,0 -24,10.75 -24,24c0,16.5 20.5,35.2 22.7,37.1c0.75,0.65 1.85,0.65 2.6,0C57.5,82.2 78,63.5 78,47C78,33.75 67.25,23 54,23z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="84"
+                android:startX="30"
+                android:startY="23"
+                android:type="linear">
+                <item android:color="#FF3B82F6" android:offset="0.0" />
+                <item android:color="#FF8B5CF6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner dark cutout for friendship connection emblem -->
+    <path
+        android:fillColor="#FF0A1024"
+        android:pathData="M54,31c8.84,0 16,7.16 16,16c0,8.84 -7.16,16 -16,16c-8.84,0 -16,-7.16 -16,-16c0,-8.84 7.16,-16 16,-16z" />
+
+    <!-- Connected Friendship Nodes inside Pin -->
+    <path
+        android:strokeColor="#FF93C5FD"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M47,47 L54,41 L61,47" />
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M47,44.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z" />
+    <path
+        android:fillColor="#FFA78BFA"
+        android:pathData="M61,44.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,38.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z" />
+
+    <!-- S&S Monogram Arc at bottom of inner circle -->
+    <path
+        android:strokeColor="#FFC4B5FD"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M46.5,53.5c2.2,2.4 5,3.5 7.5,3.5c2.5,0 5.3,-1.1 7.5,-3.5" />
+</vector>
